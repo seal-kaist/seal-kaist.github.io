@@ -76,6 +76,24 @@ export const researchDetails = [
 export const publications: Publication[] = [
   {
     year: 2026,
+    title: "Looped Models are Fast Multi-Token Predictors",
+    authors:
+      "Ayhan Suleymanzade, Sean McLeish, Sehoon Kim, Jinwoo Kim, Antoine Bosselut",
+    venue: "Preprint 2026",
+    paper: "https://arxiv.org/pdf/2611.33896",
+    code: "https://github.com/MisakiTaro0414/floodgates",
+  },
+  {
+    year: 2026,
+    title:
+      "HERALD: High-Throughput Block Diffusion LLM Inference via CPU-GPU Cooperative KV Cache Retrieval",
+    authors:
+      "Omin Kwon, Doyeon Kim, Jongseok Park, Seung Yul Lee, Sehoon Kim, Ion Stoica, Jae W. Lee",
+    venue: "Preprint 2026",
+    paper: "https://arxiv.org/pdf/2606.21633",
+  },
+  {
+    year: 2026,
     title: "GEPA-Curator: Curated Learning for Self Improving Agents",
     authors:
       "Zack Yu*, Nicholas Lee*, Minjae Lee, Lakshya Agarwal, Luca Manolache, Wonjun Kang, Matei Zaharia, Michael W. Mahoney, Kurt Keutzer, Sehoon Kim†, Amir Gholami†",
