@@ -99,6 +99,7 @@ export const publications: Publication[] = [
       "Zack Yu*, Nicholas Lee*, Minjae Lee, Lakshya Agarwal, Luca Manolache, Wonjun Kang, Matei Zaharia, Michael W. Mahoney, Kurt Keutzer, Sehoon Kim†, Amir Gholami†",
     venue: "Preprint 2026",
     paper: "https://arxiv.org/html/2610.37651v1",
+    project: "https://gepa.dev/blog/2026/12/08/gepa-curator/",
   },
   {
     year: 2026,
