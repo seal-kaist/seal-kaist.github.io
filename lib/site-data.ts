@@ -76,6 +76,26 @@ export const researchDetails = [
 export const publications: Publication[] = [
   {
     year: 2026,
+    title: "SketchSSM: Write to the Full State, Read from a Compact Sketch",
+    authors:
+      "Omin Kwon, JoongWon Shin, Minseo Kim, Kurt Keutzer, Sehoon Kim†, Jae W. Lee†",
+    venue: "ICLR 2027",
+    paper: "https://arxiv.org/pdf/2609.33051",
+    project: "https://omin-kwon.github.io/project/SketchSSM/",
+    code: "https://github.com/SNU-ARC/SketchSSM",
+  },
+  {
+    year: 2026,
+    title: "LoopSpec: Pipelined Self-Speculative Decoding for Looped Transformers",
+    authors:
+      "SangLyul Cho*, Langqing Cui*, Sehoon Kim, Dongsu Han, Insu Han",
+    venue: "ICLR 2027",
+    paper: "https://arxiv.org/pdf/2609.17184",
+    project: "https://langq1225.github.io/loopspec/",
+    code: "https://github.com/kaist-flexml-lab/loopspec",
+  },
+  {
+    year: 2026,
     title: "Looped Models are Fast Multi-Token Predictors",
     authors:
       "Ayhan Suleymanzade, Sean McLeish, Sehoon Kim, Jinwoo Kim, Antoine Bosselut",
@@ -118,26 +138,6 @@ export const publications: Publication[] = [
     authors: "Seoyoon Yum, Sehoon Kim",
     venue: "NeurIPS 2026 Workshop",
     paper: "https://arxiv.org/pdf/2610.04537",
-  },
-  {
-    year: 2026,
-    title: "SketchSSM: Write to the Full State, Read from a Compact Sketch",
-    authors:
-      "Omin Kwon, JoongWon Shin, Minseo Kim, Kurt Keutzer, Sehoon Kim†, Jae W. Lee†",
-    venue: "Preprint 2026",
-    paper: "https://arxiv.org/pdf/2609.33051",
-    project: "https://omin-kwon.github.io/project/SketchSSM/",
-    code: "https://github.com/SNU-ARC/SketchSSM",
-  },
-  {
-    year: 2026,
-    title: "LoopSpec: Pipelined Self-Speculative Decoding for Looped Transformers",
-    authors:
-      "SangLyul Cho*, Langqing Cui*, Sehoon Kim, Dongsu Han, Insu Han",
-    venue: "Preprint 2026",
-    paper: "https://arxiv.org/pdf/2609.17184",
-    project: "https://langq1225.github.io/loopspec/",
-    code: "https://github.com/kaist-flexml-lab/loopspec",
   },
   {
     year: 2025,
